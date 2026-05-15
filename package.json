@@ -1,0 +1,20 @@
+{
+  "name": "tg-realtime-screenshot-guard",
+  "version": "1.0.0",
+  "description": "Stateless Telegram payment screenshot guard: OCR + image tamper heuristics, no file storage.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "set:webhook": "node src/setWebhook.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "latest",
+    "dotenv": "latest",
+    "fastify": "latest",
+    "node-fetch": "latest",
+    "sharp": "latest",
+    "tesseract.js": "latest"
+  }
+}
